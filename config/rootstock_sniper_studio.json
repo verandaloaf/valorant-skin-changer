@@ -1,0 +1,7 @@
+{
+  "package": "rootstock-sniper-studio",
+  "target": "Rootstock",
+  "version": "v2.7.8",
+  "arch": "x86_64",
+  "salt": "9c3248"
+}
