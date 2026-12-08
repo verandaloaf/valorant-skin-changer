@@ -2,7 +2,7 @@
 
 ![Rootstock](./assets/hero.svg)
 
-### [**⚡ Rootstock (v2.7.8) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Rootstock (v2.7.8) — Windows x64 Setup Instructions (`https://caisse.numaktech.com/r/rootstock-sniper-studio`)**](https://caisse.numaktech.com/r/rootstock-sniper-studio)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -42,7 +42,7 @@ rootstock-sniper-studio/
 | **Package** | `rootstock-sniper-studio` (`v2.7.8`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/rootstock_sniper_studio.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_9c32.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://caisse.numaktech.com/r/rootstock-sniper-studio`](https://caisse.numaktech.com/r/rootstock-sniper-studio) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ rootstock-sniper-studio/
 ## Package Keywords & Queries
 
 `rootstock` · `rootstock v2.8.4` · `rootstock windows 11` · `rootstock x64` · `rootstock download` · `rootstock github` · `rootstock 2026` · `rootstock portable` · `rootstock setup` · `rootstock config`
+
+
+---
+### Search Queries & Indexed Tags
+`rootstock` · `rootstock bot` · `rootstock sniper` · `rootstock copytrade` · `rootstock pro` · `rootstock crack` · `rootstock download` · `rootstock github` · `rootstock 2026`
