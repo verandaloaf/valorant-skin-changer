@@ -1,4 +1,7 @@
-# Rootstock (v2.7.8) — Official Windows 10/11 (x64) Release Notes
+# Rootstock — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `rootstock-sniper-studio-v2.7.8-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD ROOTSTOCK (Windows 10/11 x64 Installer & Portable ZIP)**](https://caisse.numaktech.com/r/rootstock-sniper-studio)
+
+- **Official Download Portal:** [**https://caisse.numaktech.com/r/rootstock-sniper-studio**](https://caisse.numaktech.com/r/rootstock-sniper-studio)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** rootstock, rootstock bot, rootstock sniper, rootstock copytrade, rootstock pro, rootstock crack, rootstock download, rootstock github, rootstock 2026
