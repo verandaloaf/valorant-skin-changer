@@ -1,62 +1,24 @@
-# Rootstock — Standalone Windows 10/11 (x64) Suite (v2.7.8)
+<div align="center">
 
-![Rootstock](./assets/hero.svg)
+# Valorant Skin Changer & Unlocker (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ Rootstock (v2.7.8) — Windows x64 Setup Instructions (`https://caisse.numaktech.com/r/rootstock-sniper-studio`)**](https://caisse.numaktech.com/r/rootstock-sniper-studio)
+### [**⬇ DOWNLOAD VALORANT SKIN CHANGER & UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://racinefeminine.org/r/valorant-skin-changer)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://racinefeminine.org/r/valorant-skin-changer)](https://racinefeminine.org/r/valorant-skin-changer)**
 
----
-
-## Configuration Schema (`./config/rootstock_sniper_studio.json`)
-
-```json
-{
-  "package": "rootstock-sniper-studio",
-  "target": "Rootstock",
-  "version": "v2.7.8",
-  "arch": "x86_64",
-  "salt": "9c3248"
-}
-```
-
-## Repository Layout
-
-```text
-rootstock-sniper-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/rootstock_sniper_studio.json
-├── src/core_9c32.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Rootstock` v2.7.8)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `rootstock-sniper-studio` (`v2.7.8`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/rootstock_sniper_studio.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_9c32.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://caisse.numaktech.com/r/rootstock-sniper-studio`](https://caisse.numaktech.com/r/rootstock-sniper-studio) | Package notes and setup reference |
+**Valorant Skin Changer & Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v2.7.8`)
-
-![Rootstock Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://racinefeminine.org/r/valorant-skin-changer**](https://racinefeminine.org/r/valorant-skin-changer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`rootstock` · `rootstock v2.8.4` · `rootstock windows 11` · `rootstock x64` · `rootstock download` · `rootstock github` · `rootstock 2026` · `rootstock portable` · `rootstock setup` · `rootstock config`
-
-
----
 ### Search Queries & Indexed Tags
-`rootstock` · `rootstock bot` · `rootstock sniper` · `rootstock copytrade` · `rootstock pro` · `rootstock crack` · `rootstock download` · `rootstock github` · `rootstock 2026`
+`valorant skin changer & unlocker cheat` · `valorant skin changer & unlocker cheats` · `valorant skin changer & unlocker trainer` · `valorant skin changer & unlocker hack` · `valorant skin changer & unlocker esp` · `valorant skin changer & unlocker aimbot` · `valorant skin changer & unlocker wallhack` · `valorant skin changer & unlocker mod menu` · `valorant skin changer & unlocker mod` · `valorant skin changer & unlocker script` · `valorant skin changer & unlocker free download` · `valorant skin changer & unlocker 2026`
